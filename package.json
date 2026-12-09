@@ -29,6 +29,10 @@
       "@tailwindcss/oxide",
       "esbuild",
       "sharp"
-    ]
+    ],
+    "overrides": {
+      "effect@3.16.12": "3.22.1",
+      "postcss@8.4.31": "8.5.23"
+    }
   }
 }
